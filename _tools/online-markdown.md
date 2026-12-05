@@ -67,6 +67,6 @@ syntax:
 
 [Online Markdown](https://online-markdown.com) is a Markdown viewer and editor that runs entirely in your web browser. Open a .md file or paste Markdown, and the live preview is editable. There is no sign-up and nothing is uploaded.
 
-You can copy the result as formatted text, Markdown or HTML, or save it as a Markdown, HTML, Word (.docx) or PDF file. A formatting toolbar and a table of contents are included.
+You can copy the result as formatted text, Markdown or HTML, or save it as a Markdown, HTML or Word (.docx) file. The browser print dialog can also save it as a PDF. A formatting toolbar and a table of contents are included.
 
 {% include tool-syntax-table.html %}

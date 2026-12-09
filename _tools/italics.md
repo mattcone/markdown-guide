@@ -1,7 +1,7 @@
 ---
 title: Italics
 category: documents
-description: "Italics is a Markdown viewer and editor that shows .md files as formatted documents you can read and edit in place."
+description: "Italics is a Markdown viewer and editor that shows .md files as formatted, editable documents."
 icon: italics.png
 website: https://useitalics.com
 syntax:

@@ -1,7 +1,7 @@
 ---
 title: Mardo
 category: "documents"
-description: "Mardo is a native Core Text macOS Markdown viewer and free Finder Quick Look extension that launches faster than NSTextView, opens 50 GiB files in ~45 MiB RAM, and integrates with AI agents over local MCP."
+description: "Fast, free native macOS Markdown viewer with Quick Look, no WebViews. Launches faster than Apple's own NSTextView and opens 50 GiB files in less than 50 MB RAM with sub-13 ms jumps."
 icon: mardo.png
 website: https://mardo.app
 syntax:
@@ -79,9 +79,9 @@ see-also:
     link: https://github.com/FloofLogic/mardo
 ---
 
-[Mardo](https://mardo.app) is a native macOS Markdown viewer, Finder Quick Look extension, and optional editor developed by Floof Logic on its own Core Text engine (`MarkEngineV3`) with no WebView, Electron, or JavaScript runtime. It launches faster than Apple's own `NSTextView`, opens 50 GiB Markdown files in roughly 45 MiB of settled memory with sub-13 ms jumps, and works directly on ordinary local `.md` files with no vault, import step, or account.
+[Mardo](https://mardo.app) is a fast, free native macOS Markdown viewer with Finder Quick Look and no WebViews. It launches faster than Apple's own `NSTextView`, opens 50 GiB Markdown files in less than 50 MB RAM with sub-13 ms jumps, and works directly on ordinary local `.md` files with no vault, import step, or account.
 
-The standalone reader, Finder Quick Look preview, Finder thumbnails, Follow Live Edits (live in-place updates while external tools or AI coding agents save a file), Timewarp save-by-save diff history, Find, Outline, and local MCP server (letting Claude Code, Codex, and Claude Desktop open exact line ranges or read highlighted text with no network port) are free forever. An optional one-time Mardo Pro upgrade unlocks Rendered and Source editing as well as PDF and standalone HTML export.
+Mardo is built for reading AI Markdown while it's being edited: it follows live saves in place without losing scroll position, scrubs recent revisions with Timewarp, and works with Claude Code and Codex via local MCP for highlighting lines being written and collaborating on documents. Reading, Finder Quick Look, live reload, Timewarp, and MCP viewing tools are free forever; an optional one-time Mardo Pro upgrade adds editing and PDF/HTML export.
 
 {% include image.html file="/assets/images/tools/mardo.png" alt="Mardo native macOS Markdown viewer" %}
 

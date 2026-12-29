@@ -30,51 +30,58 @@ syntax:
     available: y
   - id: images
     available: y
-    notes: "The preview loads remote images from their hosts. Word exports use a placeholder with the alt text."
+    notes: "Insert local PNG or JPEG files to include them in Word. Remote images load from their hosts unless blocked."
   - id: tables
     available: y
   - id: fenced-code-blocks
     available: y
   - id: syntax-highlighting
-    available: n
-    notes: "The preview displays fenced code without syntax coloring."
+    available: y
+    notes: "Add a supported language such as js or python to a fenced code block. Unrecognized languages and oversized blocks remain plain."
   - id: footnotes
     available: y
-    notes: "Word exports place linked notes at the end of the document."
+    notes: "Word uses linked notes by default. Native footnotes are optional for simple notes with one reference each."
   - id: heading-ids
-    available: p
-    notes: "The preview generates IDs automatically. Custom IDs such as `{#custom-id}` appear as text."
+    available: y
+    notes: "IDs are generated automatically. Enable Extended Markdown for custom IDs such as {#results}."
   - id: definition-lists
-    available: n
+    available: y
+    notes: "Enable Extended Markdown and start each definition with a colon and a space."
   - id: strikethrough
     available: y
+    notes: "Use double tildes in either mode. Extended Markdown reserves single tildes for subscripts."
   - id: task-lists
     available: y
     notes: "Checkboxes are read-only in the preview. Word exports use checkbox characters."
   - id: emoji-cp
     available: y
   - id: emoji-sc
-    available: n
+    available: y
+    notes: "Enable Extended Markdown for recognized shortcodes such as :rocket:."
   - id: highlight
-    available: n
+    available: y
+    notes: "Enable Extended Markdown and enclose text in double equals signs."
   - id: subscript
-    available: n
-    notes: "Single tildes apply strikethrough."
+    available: y
+    notes: "Enable Extended Markdown for H~2~O."
   - id: superscript
-    available: n
+    available: y
+    notes: "Enable Extended Markdown for x^2^."
   - id: auto-url-linking
     available: y
   - id: disabling-auto-url
     available: y
   - id: html
-    available: n
-    notes: "Raw HTML tags are removed. Text inside them can remain."
+    available: p
+    notes: "Enable Safe HTML for selected tags such as kbd, abbr and details. Scripts and iframes are excluded."
 ---
 
-[MD Convert](https://mdconvert.co/) is a browser-based Markdown editor with a live preview. You can open a Markdown file up to 2 MB or paste text into the editor. The editor processes the document in your browser.
+[MD Convert](https://mdconvert.co/) is a Markdown editor with a live preview. Open a Markdown file up to 2 MiB or paste text. The editor processes your document in the browser.
 
-You can copy the formatted preview, download a Word document (.docx), or use the browser’s print dialog to save a PDF. Supported LaTeX equations become editable equations in Word.
+You can insert local images, preview LaTeX equations and check for conversion issues. Word exports preserve supported equations as editable math. To save a PDF, use the browser’s print dialog.
 
-The table describes the live preview. Some elements appear differently in exported documents.
+The Tools menu includes converters for HTML, EPUB and PowerPoint. You can also export tables to Excel, CSV or JSON, combine files, split a document by heading or convert several files into a ZIP archive.
+
+The table describes the live preview. Extended Markdown and Safe HTML are separate settings, both off by default. Export formats vary in what they preserve.
 
 {% include tool-syntax-table.html %}

@@ -79,6 +79,6 @@ syntax:
 
 [GoTipe](https://gotipe.com/) is an editor that developers can embed in a web application. Its [React page editor](https://gotipe.com/docs/ui/page-editor/) opens a Markdown string and gives the application the updated file after an edit. The application decides where to save it. We tested PageEditor 0.1.6 with Markdown codec 0.1.3 and the standard theme, without an optional code highlighter.
 
-Some Markdown can survive a save even when the editor cannot render it. For example, a footnote definition remains in the file, but clicking the reference does not take the reader to the note. The table describes what readers see in the editor. The Markdown codec and headless packages use the MIT license. The ready-made editor and its themes have [separate license terms](https://gotipe.com/docs/resources/licensing/).
+Some Markdown can survive a save even when the editor cannot render it. For example, a footnote definition remains in the file, but clicking the reference does not take the reader to the note. The table describes what readers see in the editor. The Markdown codec and headless packages use the MIT license. The editor UI tested here (0.1.6) had separate terms. The editor UI and themes have used the [MIT license since 0.1.7](https://github.com/veniameen/gotipe/blob/v0.1.9/docs-site/resources/licensing.md#check-an-existing-installation).
 
 {% include tool-syntax-table.html %}

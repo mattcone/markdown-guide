@@ -177,6 +177,8 @@ To create an ordered list, add line items with numbers followed by periods. The 
 
 CommonMark and a few other lightweight markup languages let you use a parenthesis (`)`) as a delimiter (e.g., `1) First item`), but not all Markdown applications support this, so it isn’t a great option from a compatibility perspective. For compatibility, use periods only.
 
+If a numbered list appears as a paragraph, check the period after the number. In CommonMark, a fullwidth period (`．`), as in `1． First item`, leaves the line as plain text. Use an ASCII period (`.`), as in `1. First item`, to start the list.
+
 <table class="table table-bordered">
   <thead class="thead-light">
     <tr>

@@ -1,7 +1,7 @@
 ---
 title: MiniWriter
 category: documents
-description: "MiniWriter is a Markdown editor for Mac with local files and optional Vim commands."
+description: "MiniWriter is a Mac app for taking notes and writing drafts in Markdown."
 icon: miniwriter.png
 website: https://miniwriter.app/
 syntax:
@@ -71,14 +71,14 @@ syntax:
     notes: "Preview renders `<em>`, `<strong>`, `<br>`, and simple `<div>` blocks. A `<details>` block displays as text."
 ---
 
-[MiniWriter](https://miniwriter.app/) is a Mac Markdown editor that saves notes as local `.md` files and opens them in tabs. Select **Preview** to see the formatted note, including tables and task lists. You can also enable Vim keybindings.
+[MiniWriter](https://miniwriter.app/) is a Markdown editor for Macs with Apple silicon. It’s handy if you use your text editor as a scratchpad. You can open a tab, jot something down, and close it without ever naming the file. MiniWriter saves each new note as a `.md` file in `~/Documents/MiniWriter/`.
 
-Search includes closed notes. If you saved the itinerary below and remember only the neighborhood, press ⌘P and search for `Chelsea`. Choose the result to reopen the note at the matching line.
+To see how a Markdown table or task list will look, click the eye in the lower-right corner of the window or press **Command-R**.
 
 {% include image.html file="/assets/images/tools/miniwriter-preview.png" alt="MiniWriter Preview showing a New York weekend checklist and itinerary table" %}
 
-MiniWriter requires a Mac with Apple silicon and macOS 15 or later. The free seven-day trial starts when you register your first Mac. A one-time purchase of US$19.99 plus applicable taxes covers MiniWriter 1.x on up to three registered Macs at a time.
+You don’t have to remember what you called a note to find it again. For example, to find the itinerary shown above, press **Command-P** and type `Chelsea`. MiniWriter searches both open and closed notes. Select the result to jump to the row for Sunday.
 
-The support table reflects Preview in MiniWriter 1.0.1.
+If you use Vim, you can enable the key bindings by selecting **View** > **Vim Mode**.
 
 {% include tool-syntax-table.html %}

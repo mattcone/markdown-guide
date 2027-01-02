@@ -1,9 +1,9 @@
 ---
-title: Article Studio
+title: md2xarticle
 category: "online editor"
-description: "Article Studio converts Markdown into X (Twitter) Articles."
+description: "md2xarticle converts Markdown into X (Twitter) Articles."
 icon: article-studio.png
-website: https://md2xarticle.com
+website: https://md2xarticle.com/
 syntax:
   - id: headings
     available: p
@@ -76,11 +76,11 @@ syntax:
     notes: "Line breaks and comments are normalized. Other raw HTML is flagged so content is not dropped silently."
 ---
 
-[Article Studio](https://md2xarticle.com) is a free, browser-based editor for publishing Markdown as an X (formerly Twitter) Article. Paste or import a Markdown file, preview how it will look, then copy the formatted title and body or create an unpublished X draft with the free Chrome companion.
+[md2xarticle](https://md2xarticle.com/) is a free, browser-based editor for publishing Markdown as an X (formerly Twitter) Article. Paste or import a Markdown file, preview how it will look, then copy the formatted title and body or create an unpublished X draft with the free Chrome companion.
 
-X Articles doesn't accept Markdown directly, so Article Studio converts it. Tables can stay native or become PNG images, Mermaid code blocks are rendered as PNG images, and local images are matched after you select their folder. Anything that would lose content, like footnotes or raw HTML, is flagged with a link to the source line instead of being dropped.
+X Articles doesn't accept Markdown directly, so md2xarticle converts it. Tables can stay native or become PNG images, Mermaid code blocks are rendered as PNG images, and local images are matched after you select their folder. Anything that would lose content, like footnotes or raw HTML, is flagged with a link to the source line instead of being dropped.
 
-{% include image.html file="/assets/images/tools/article-studio.png" alt="Article Studio Markdown to X Articles editor" %}
+{% include image.html file="/assets/images/tools/article-studio.png" alt="md2xarticle Markdown to X Articles editor" %}
 
 Articles and images are prepared and saved in your browser. They're sent to X only when you confirm draft creation in the companion. Your X account needs access to Articles.
 
